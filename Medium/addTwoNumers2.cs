@@ -1,4 +1,4 @@
-//Resolucao 1 do exercicio addTwoNumers 2 do LeetCode;
+//Resolucao 2 do exercicio addTwoNumers 2 do LeetCode - (reconstroi os numeros e depois realiza a soma,e depois coloca o numero invertido em uma lista de nós,porém não funciona para listas com muitos nós, pois a soma dos seus numeros causam overflow) ;
 /**
  * Definition for singly-linked list.
  * public class ListNode {
